@@ -1,20 +1,20 @@
 {
-  "name": "pyocse",
-  "package": "pyocse",
-  "version": "1.0.0",
-  "title": "مكتبة pyocse — مكتبة pyocse للغة APL للغة APL",
-  "description": "مكتبة pyocse للغة APL. كلمات عربية للغة APL تلف حزمة pyocse.",
-  "entry": "pyocse_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyocse"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyocse"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyocse"
+ "name": "pyocse",
+ "package": "pyocse",
+ "version": "1.0.0",
+ "title": "مكتبة pyocse للغة APL",
+ "description": "مكتبة pyocse للغة APL. كلمات عربية للغة APL تلف حزمة pyocse.",
+ "entry": "pyocse_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyocse"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyocse"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyocse"
 }
