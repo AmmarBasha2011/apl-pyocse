@@ -3,7 +3,7 @@
  "package": "pyocse",
  "version": "1.0.0",
  "title": "مكتبة pyocse للغة APL",
- "description": "مكتبة pyocse للغة APL. كلمات عربية للغة APL تلف حزمة pyocse.",
+ "description": "محاكاة البلورات العضوية بأسماء عربية: التحليل والواجهات والبنية.",
  "entry": "pyocse_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
